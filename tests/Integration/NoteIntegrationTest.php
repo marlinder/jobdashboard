@@ -1,15 +1,15 @@
 <?php
 
-namespace OCA\NotesTutorial\Tests\Integration\Controller;
+namespace OCA\JobDashboard\Tests\Integration\Controller;
 
 use OCP\AppFramework\App;
 use OCP\IRequest;
 use PHPUnit\Framework\TestCase;
 
 
-use OCA\NotesTutorial\Db\Note;
-use OCA\NotesTutorial\Db\NoteMapper;
-use OCA\NotesTutorial\Controller\NoteController;
+use OCA\JobDashboard\Db\Note;
+use OCA\JobDashboard\Db\NoteMapper;
+use OCA\JobDashboard\Controller\NoteController;
 
 class NoteIntegrationTest extends TestCase {
 	private $controller;

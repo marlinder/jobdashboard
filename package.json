@@ -7,13 +7,13 @@
     "John Molakvoæ <skjnldsv@protonmail.com>"
   ],
   "bugs": {
-    "url": "https://github.com/nextcloud/app-tutorial/issues"
+    "url": "https://github.com/nextcloud/jobdashboard"
   },
   "repository": {
-    "url": "https://github.com/nextcloud/app-tutorial",
+    "url": "https://github.com/nextcloud/jobdashboard",
     "type": "git"
   },
-  "homepage": "https://github.com/nextcloud/app-tutorial",
+  "homepage": "https://github.com/nextcloud/jobdashboard",
   "license": "agpl",
   "private": true,
   "scripts": {

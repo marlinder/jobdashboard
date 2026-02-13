@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace OCA\NotesTutorial\Migration;
+namespace OCA\JobDashboard\Migration;
 
 use Closure;
 use OCP\DB\ISchemaWrapper;

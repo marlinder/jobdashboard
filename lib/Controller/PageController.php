@@ -1,8 +1,8 @@
 <?php
 
-namespace OCA\NotesTutorial\Controller;
+namespace OCA\JobDashboard\Controller;
 
-use OCA\NotesTutorial\AppInfo\Application;
+use OCA\JobDashboard\AppInfo\Application;
 use OCP\AppFramework\Controller;
 use OCP\AppFramework\Http\TemplateResponse;
 use OCP\IRequest;

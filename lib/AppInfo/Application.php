@@ -1,6 +1,6 @@
 <?php
 
-namespace OCA\NotesTutorial\AppInfo;
+namespace OCA\JobDashboard\AppInfo;
 
 use OCP\AppFramework\App;
 
